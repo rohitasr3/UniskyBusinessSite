@@ -38,6 +38,7 @@ jobs:
         env:
           STATIC_EXPORT: "true"
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_PUBLIC_YOUTUBE_API_URL: ${{ vars.NEXT_PUBLIC_YOUTUBE_API_URL }}
         run: npm run build
 
       - name: Upload Pages artifact

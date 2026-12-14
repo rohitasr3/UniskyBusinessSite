@@ -29,6 +29,8 @@ export const BRAND_IDENTITY = {
   logoSrc: "/brand/unisky-logo-original.png",
   /** Eagle-only silhouette extracted from supplied logo for WebGL fallback */
   eagleFallbackSrc: "/brand/unisky-eagle-light.png",
+  /** Official Unisky YouTube Channel URL (editable anytime in /admin) */
+  defaultYoutubeChannelUrl: "https://www.youtube.com/@uniskybusiness.official",
 } as const;
 
 export const HERO_CONTENT = {

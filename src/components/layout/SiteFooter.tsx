@@ -84,10 +84,18 @@ export function SiteFooter() {
             © {new Date().getFullYear()} {BRAND_IDENTITY.name}. All rights
             reserved.
           </span>
-          <span className="flex items-center gap-2">
-            <span className="h-1.5 w-1.5 bg-brand-gold" />
-            {BRAND_IDENTITY.tagline}
-          </span>
+          <div className="flex items-center gap-5">
+            <Link
+              href="/admin"
+              className="hover:text-ink-dark transition-colors underline underline-offset-4 decoration-black/20"
+            >
+              Admin
+            </Link>
+            <span className="flex items-center gap-2">
+              <span className="h-1.5 w-1.5 bg-brand-gold" />
+              {BRAND_IDENTITY.tagline}
+            </span>
+          </div>
         </div>
       </div>
     </footer>

@@ -1,0 +1,17 @@
+name = "unisky-youtube-worker"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+
+# Automatically refresh cached YouTube videos every 6 hours
+[triggers]
+crons = ["0 */6 * * *"]
+
+[vars]
+# Comma-separated allowed frontend origins for CORS
+ALLOWED_ORIGINS = "https://rohitasr3.github.io,http://localhost:3000,http://192.168.18.7:3000"
+
+# Create KV namespace with: npx wrangler kv namespace create YOUTUBE_CACHE
+# Then paste the returned id below before deploying.
+[[kv_namespaces]]
+binding = "YOUTUBE_CACHE"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
