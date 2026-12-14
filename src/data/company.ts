@@ -201,3 +201,4 @@ export const LEGAL_NAV: NavItem[] = [
   { label: "Shipping Policy", href: "/shipping-policy" },
   { label: "Contact Information", href: "/contact-information" },
 ];
+
