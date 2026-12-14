@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-black: #000000;
+  --color-brand-gold: #FDC403;
+  --color-brand-white: #FFFFFF;
+  --color-surface-dark: #111111;
+  --color-surface-dark-elevated: #1A1A1A;
+  --color-surface-light: #F8F8F6;
+  --color-ink-dark: #111111;
+  --color-ink-muted-dark: #555552;
+  --color-ink-muted-light: #A4A4A0;
+
+  --font-display: var(--font-display-sans), system-ui, sans-serif;
+  --font-sans: var(--font-body-sans), system-ui, sans-serif;
+  --font-mono: var(--font-mono-accent), ui-monospace, monospace;
+}
+
+:root {
+  --bg-black: #000000;
+  --bg-dark: #111111;
+  --bg-light: #F8F8F6;
+  --bg-white: #FFFFFF;
+  --accent-gold: #FDC403;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-light: rgba(17, 17, 17, 0.1);
+}
+
+html {
+  background-color: #FFFFFF;
+  color: #111111;
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF;
+  color: #111111;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #FDC403;
+  color: #000000;
+}
+
+/* Apple / Awwwards editorial typography scale */
+.type-hero {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 6.4vw, 6.25rem);
+  line-height: 0.96;
+  letter-spacing: -0.038em;
+  font-weight: 600;
+}
+
+.type-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 4.2vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+.type-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.375rem);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.type-lead {
+  font-family: var(--font-sans);
+  font-size: clamp(1.0625rem, 1.3vw, 1.3125rem);
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+}
+
+.type-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Editorial structural grid */
+.unisky-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+.unisky-section {
+  padding-block: clamp(5rem, 9.5vw, 8.75rem);
+}
+
+/* Focus accessibility */
+:focus-visible {
+  outline: 2px solid #FDC403;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
